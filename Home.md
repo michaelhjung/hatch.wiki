@@ -1,0 +1,16 @@
+# Welcome to the hatch wiki!
+
+## [Why hatch?]()
+  Decision-making process for choosing this project as my App Academy capstone project.
+
+## [Backend API Documentation]()
+  API routes used to interact with the database.
+
+## [Database Schema]()
+  Schema of the database.
+
+## [Features List]()
+  Details on the app features.
+
+## [Redux Store Shape]()
+  Pseudo code for the Redux store state.
