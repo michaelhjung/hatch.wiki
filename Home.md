@@ -1,6 +1,6 @@
 # Welcome to the hatch wiki!
 
-## [Why hatch?]()
+## [Why hatch?](https://github.com/michaelhjung/hatch/wiki/Why-hatch%3F)
   Decision-making process for choosing this project as my App Academy capstone project.
 
 ## [Backend API Documentation]()
