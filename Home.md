@@ -6,7 +6,7 @@
 ## [Backend API Documentation]()
   API routes used to interact with the database.
 
-## [Database Schema]()
+## [Database Schema](https://github.com/michaelhjung/hatch/wiki/Database-Schema)
   Schema of the database.
 
 ## [Features List]()
