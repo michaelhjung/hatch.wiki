@@ -1,8 +1,5 @@
 # Welcome to the hatch wiki!
 
-## [Why hatch?](https://github.com/michaelhjung/hatch/wiki/Why-hatch%3F)
-  Decision-making process for choosing this project as my App Academy capstone project.
-
 ## [Backend API Documentation](https://github.com/michaelhjung/hatch/wiki/Backend-API-Documentation)
   API routes used to interact with the database.
 
@@ -20,3 +17,6 @@
 
 ## [Wireframes](https://github.com/michaelhjung/hatch/wiki/Wireframes)
   Rough lofi version wireframes.
+
+## [Why hatch?](https://github.com/michaelhjung/hatch/wiki/Why-hatch%3F)
+  Decision-making process for choosing this project as my App Academy capstone project.
