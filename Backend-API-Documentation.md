@@ -60,6 +60,7 @@ Returns the information about the current user that is logged in.
       "drop_count": 2,
       "clue_count": 2,
       "won": False,
+      "current_room": 1,
       "Event_Logs": [
         {
             "id": 1,
@@ -129,6 +130,7 @@ Logs in a current User with valid credentials and returns the current User's inf
       "drop_count": 2,
       "clue_count": 2,
       "won": False,
+      "current_room": 1,
       "created_at": "2022-10-23 17:11:07"
     }
     ```
@@ -202,6 +204,7 @@ User's information.
       "drop_count": 0,
       "clue_count": 0,
       "won": False,
+      "current_room": 1,
       "created_at": "2022-10-23 17:11:07"
     }
     ```
