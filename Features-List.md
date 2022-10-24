@@ -16,5 +16,7 @@
 ## Notes
 * Users can create, read, update, and delete notes.
 
+<br/>
+<br/>
 
 <i>**Note: All CRUD functionality is available in the backend api routes for most of the following features. However, due to the nature of the app, some CRUD features are intentionally limited in the frontend and/or automated for the user.</i>
