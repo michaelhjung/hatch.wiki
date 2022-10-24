@@ -16,6 +16,9 @@
 ## Notes
 * Users can create, read, update, and delete notes.
 
+## Future Implementations
+* Future updates will implement multi-player modes and other escape room "Games" (a collection of related rooms), that users can choose to play.
+
 <br/>
 <br/>
 
