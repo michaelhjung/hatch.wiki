@@ -9,7 +9,7 @@
 ## [Database Schema](https://github.com/michaelhjung/hatch/wiki/Database-Schema)
   Schema of the database.
 
-## [User Stories]()
+## [User Stories](https://github.com/michaelhjung/hatch/wiki/User-Stories)
   User stories.
 
 ## [Features List](https://github.com/michaelhjung/hatch/wiki/Features-List)
