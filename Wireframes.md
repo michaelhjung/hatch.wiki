@@ -1,1 +1,1 @@
-<img width="1061" alt="hatch-wireframe-v2" src="https://user-images.githubusercontent.com/6489585/197643570-6ab3e4b0-d058-4592-9b11-fc0cf394c5b8.png">
+<img width="1455" alt="hatch-wireframe-v2" src="https://user-images.githubusercontent.com/6489585/197644157-82484874-97c8-4bd9-bf25-b45d9e37e2a3.png">
