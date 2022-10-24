@@ -9,8 +9,14 @@
 ## [Database Schema](https://github.com/michaelhjung/hatch/wiki/Database-Schema)
   Schema of the database.
 
+## [User Stories]()
+  User stories.
+
 ## [Features List](https://github.com/michaelhjung/hatch/wiki/Features-List)
   Details on the app features.
 
 ## [Redux Store Shape](https://github.com/michaelhjung/hatch/wiki/Redux-Store-Shape)
   Pseudo code for the Redux store state.
+
+## [Wireframes](https://github.com/michaelhjung/hatch/wiki/Wireframes)
+  Rough lofi version wireframes.
