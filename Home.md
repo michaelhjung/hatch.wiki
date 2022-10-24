@@ -9,7 +9,7 @@
 ## [Database Schema](https://github.com/michaelhjung/hatch/wiki/Database-Schema)
   Schema of the database.
 
-## [Features List]()
+## [Features List](https://github.com/michaelhjung/hatch/wiki/Features-List)
   Details on the app features.
 
 ## [Redux Store Shape](https://github.com/michaelhjung/hatch/wiki/Redux-Store-Shape)
