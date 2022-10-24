@@ -5,10 +5,10 @@
 
 ## Rooms
 * Rooms are created automatically upon account creation, and associated with the session user.
-* As the user advances in the game and interacts with the app, room data is read and updated.
+* As the user advances in the game and interacts with the app, room data is created, read, and updated.
 
 ## Items
-* As the user advances in the game and interacts with the app, item data is created, read, and deleted.
+* As the user advances in the game and interacts with the app, item data is created, read, updated, and deleted.
 
 ## Event Logs
 * As the user advances in the game and interacts with the app, event log data is created, read, updated, and deleted.
