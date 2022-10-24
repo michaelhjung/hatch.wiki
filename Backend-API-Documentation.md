@@ -251,6 +251,74 @@ User's information.
     }
     ```
 
+### Update a User
+Updates and returns an existing User.
+
+- Require Authentication: True
+- Require Proper Authorization: User account must belong to the current logged in user.
+- Request
+  - Method: PUT
+  * URL: /api/users/<int:user_id>
+  - Headers:
+    - Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "viz": 2,
+      "str": 2,
+      "pickup_count": 2,
+      "drop_count": 2,
+      "clue_count": 7,
+      "won": True,
+      "current_room": 6
+    }
+    ```
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "id": 1,
+      "first_name": "John",
+      "last_name": "Smith",
+      "username": "johnsmith",
+      "email": "john.smith@gmail.com",
+      "profile_pic": "profile_pic.url",
+      "secret_code": "pancakes1",
+      "viz": 2,
+      "str": 2,
+      "pickup_count": 2,
+      "drop_count": 2,
+      "clue_count": 7,
+      "won": True,
+      "current_room": 7,
+      "created_at": "2022-10-23 17:11:07"
+      "updated_at": "2022-10-31 13:57:01"
+    }
+    ```
+* Error response: Body validation errors
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "message": "Validation error",
+      "status_code": 400,
+      "errors": {
+        "viz": "Viz must be an integer between 1-3",
+        "str": "Str must be an integer between 1-20",
+        "pickup_count": "Pickup count must be a positive integer",
+        "drop_count": "Drop count must be a positive integer",
+        "clue_count": "Clue count must be a positive integer",
+        "won": "Won must be a boolean",
+        "current_room": "Current room must be an integer between 1-7",
+      }
+    }
+    ```
+
 
 #
 
