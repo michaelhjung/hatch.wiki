@@ -74,7 +74,7 @@ Returns the information about the current user that is logged in.
       "Items": [
         {
             "id": 1,
-            "room_id": None,
+            "room_id": 1,
             "user_id": 1,
             "name": "key",
             "serial_id": "K5723EFG",
@@ -114,7 +114,7 @@ Logs in a current User with valid credentials and returns the current User's inf
   * Status Code: 200
   * Headers:
     * Content-Type: application/json
-  * Body:
+  - Body:
     ```json
     {
       "id": 1,
@@ -131,7 +131,35 @@ Logs in a current User with valid credentials and returns the current User's inf
       "clue_count": 2,
       "won": False,
       "current_room": 1,
-      "created_at": "2022-10-23 17:11:07"
+      "Event_Logs": [
+        {
+            "id": 1,
+            "room_id": 1,
+            "user_id": 1,
+            "title": "Waking Up",
+            "body": "You wake up with a bad headache. Your vision is blurry.",
+            "created_at": "2022-10-23 17:13:34"
+        }
+      ],
+      "Items": [
+        {
+            "id": 1,
+            "room_id": 1,
+            "user_id": 1,
+            "name": "key",
+            "serial_id": "K5723EFG",
+            "created_at": "2022-10-23 17:17:20"
+        }
+      ],
+      "Notes": [
+        {
+            "id": 1,
+            "user_id": 1,
+            "title": "Room 1",
+            "body": "My secret code is: bananapancakes1",
+            "created_at": "2022-10-23 17:15:07"
+        }
+      ]
     }
     ```
 * Error Response: Invalid credentials
@@ -188,7 +216,7 @@ User's information.
   * Status Code: 200
   * Headers:
     * Content-Type: application/json
-  * Body:
+  - Body:
     ```json
     {
       "id": 1,
@@ -205,7 +233,16 @@ User's information.
       "clue_count": 0,
       "won": False,
       "current_room": 1,
-      "created_at": "2022-10-23 17:11:07"
+      "created_at": "2022-10-23 17:11:07",
+      "Event_Logs": [
+        {}
+      ],
+      "Items": [
+        {}
+      ],
+      "Notes": [
+        {}
+      ]
     }
     ```
 * Error response: User already exists with the specified email
@@ -359,7 +396,7 @@ Returns all of the current user's Rooms.
           "Items": [
             {
                 "id": 1,
-                "room_id": None,
+                "room_id": 1,
                 "user_id": 1,
                 "name": "key",
                 "serial_id": "K5723EFG",
@@ -405,7 +442,7 @@ Returns the details of a Room specified by its "progress id".
     "Items": [
       {
         "id": 1,
-        "room_id": None,
+        "room_id": 1,
         "user_id": 1,
         "name": "key",
         "serial_id": "K5723EFG",
@@ -599,7 +636,7 @@ Returns all of the current user's Items.
       "Items": [
         {
           "id": 1,
-          "room_id": None,
+          "room_id": 1,
           "user_id": 1,
           "name": "key",
           "serial_id": "K5723EFG",
@@ -700,7 +737,7 @@ Creates and returns a new Item.
     ```json
   {
     "id": 2,
-    "room_id": None,
+    "room_id": 1,
     "user_id": 1,
     "name": "bat",
     "serial_id": "Q4302G",
@@ -753,7 +790,7 @@ Updates and returns an existing Item.
     ```json
   {
     "id": 2,
-    "room_id": None,
+    "room_id": 1,
     "user_id": 1,
     "name": "water",
     "serial_id": "W4T3R",
