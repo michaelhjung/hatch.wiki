@@ -26,34 +26,48 @@
 ## Notes
 ### Create Notes
 * As a logged in user, I want to be able to post helpful notes for helping remember clues I find.
+  * I will have access to create notes in the "notes" section with a convenient and intuitive "+" icon button.
+    * When I click the "+" icon, I will have access to a create note form that lets me fill out the details to create a note.
   * When I enter invalid data on the create note form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
 
 ### Viewing Notes
 * As a logged in user, I want to be able to view created notes for helping remember clues I find.
+  * This will be located towards the bottom of the screen in a section labeled "notes".
 
 ### Updating Notes
 * As a logged in user, I want to be able to update my notes if desired.
+  * I will have access to update notes in the "notes" section with a convenient and intuitive "pencil" icon button.
+    * When I click the "pencil" icon, I will have access to an update note form that lets me fill out the details to update the note.
   * When I enter invalid data on the update note form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
 
 ### Deleting Notes
 * As a logged in user, I want to be able to delete my notes if desired.
+  * I will have access to delete notes in the "notes" section with a convenient and intuitive "trash" icon button.
+    * When I click the "trash" icon, I my item will be deleted and removed from my "notes" section.
 
 
 ## Items
 ### Create Items
 * As a logged in user, I want to be able to create items to help me advance in the game.
+  * I will have access to create items in the "items" section with a convenient and intuitive "+" icon button.
+    * When I click the "+" icon, I will have access to a create item form that lets me fill out the details to create an item.
   * When I enter invalid data on the create item form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
 
 ### Viewing Items
 * As a logged in user, I want to be able to view created items to remember what items I created and is associated with my user account.
+  * This will be located towards the bottom of the screen in a section labeled "items".
 
 ### Updating Items
 * As a logged in user, I want to be able to update my item details if desired.
+  * I will have access to update items in the "items" section with a convenient and intuitive "pencil" icon button.
+    * When I click the "pencil" icon, I will have access to an update item form that lets me fill out the details to update the item.
   * When I enter invalid data on the update item form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
 
 ### Deleting Items
+  * I will have access to delete items in the "items" section with a convenient and intuitive "trash" icon button.
+    * When I click the "trash" icon, I my item will be deleted and removed from my "items" section.
 * As a logged in user, I want to be able to delete my items if they are no longer needed.
