@@ -12,5 +12,5 @@
 ## [Features List]()
   Details on the app features.
 
-## [Redux Store Shape]()
+## [Redux Store Shape](https://github.com/michaelhjung/hatch/wiki/Redux-Store-Shape)
   Pseudo code for the Redux store state.
