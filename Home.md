@@ -3,7 +3,7 @@
 ## [Why hatch?](https://github.com/michaelhjung/hatch/wiki/Why-hatch%3F)
   Decision-making process for choosing this project as my App Academy capstone project.
 
-## [Backend API Documentation]()
+## [Backend API Documentation](https://github.com/michaelhjung/hatch/wiki/Backend-API-Documentation)
   API routes used to interact with the database.
 
 ## [Database Schema](https://github.com/michaelhjung/hatch/wiki/Database-Schema)
