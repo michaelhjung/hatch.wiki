@@ -636,7 +636,7 @@ Returns all of a room's images
 - Require Authentication: True
 - Request
   - Method: GET
-  - URL: /api/rooms/images/<int:room_id>
+  - URL: /api/rooms/<int:room_id>/images
   - Body: None
 - Successful Response
   - Status Code: 200
