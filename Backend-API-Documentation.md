@@ -501,7 +501,6 @@ Creates and returns a new Room.
       "message": "Validation Error",
       "staus_code": 400,
       "errors": {
-         "user_id": "User ID is required.",
          "progress_id": "Progress ID is required.",
          "name": "Name of room is required.",
          "img": "Image is required.",
@@ -555,7 +554,6 @@ Updates and returns an existing Room.
       "message": "Validation Error",
       "staus_code": 400,
       "errors": {
-         "user_id": "User ID is required.",
          "progress_id": "Progress ID is required.",
          "name": "Name of room is required.",
          "img": "Image is required.",
@@ -749,7 +747,6 @@ Creates and returns a new Item.
       "message": "Validation Error",
       "staus_code": 400,
       "errors": {
-         "user_id": "User ID is required.",
          "name": "Name of item is required.",
          "serial_id": "Serial ID is required.",
          "img": "Image is required.",
@@ -803,7 +800,6 @@ Updates and returns an existing Item.
       "message": "Validation Error",
       "staus_code": 400,
       "errors": {
-         "user_id": "User ID is required.",
          "name": "Name of item is required.",
          "serial_id": "Serial ID is required.",
          "img": "Image is required.",
