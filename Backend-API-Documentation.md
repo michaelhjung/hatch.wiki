@@ -669,7 +669,7 @@ Returns all of a room's images
     ```
 
 
-### Get Details of a Room Image by Room id
+### Get Details of a Room Image by Room Image id
 Returns the details of a Room Image specified by a Room id.
 
 - Require Authentication: True
