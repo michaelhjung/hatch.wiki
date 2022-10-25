@@ -345,7 +345,7 @@ Updates and returns an existing User.
         "drop_count": "Drop count must be a positive integer",
         "clue_count": "Clue count must be a positive integer",
         "won": "Won must be a boolean",
-        "current_room": "Current room must be an integer between 1-7",
+        "current_room": "Current room must be an integer between 1-8",
       }
     }
     ```
