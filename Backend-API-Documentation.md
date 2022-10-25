@@ -233,10 +233,7 @@ User's information.
       "clue_count": 0,
       "won": False,
       "current_room": 1,
-      "created_at": "2022-10-23 17:11:07",
-      "Event_Logs": [],
-      "Items": [],
-      "Notes": []
+      "created_at": "2022-10-23 17:11:07"
     }
     ```
 * Error response: User already exists with the specified email
