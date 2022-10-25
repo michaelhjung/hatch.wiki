@@ -55,10 +55,6 @@ Returns the information about the current user that is logged in.
       "profile_pic": "profile_pic.url",
       "secret_code": "pancakes1",
       "viz": 3,
-      "str": 10,
-      "pickup_count": 4,
-      "drop_count": 2,
-      "clue_count": 2,
       "won": False,
       "current_room": 1,
       "Event_Logs": [
@@ -128,10 +124,6 @@ Logs in a current User with valid credentials and returns the current User's inf
       "profile_pic": "profile_pic.url",
       "secret_code": "pancakes1",
       "viz": 3,
-      "str": 10,
-      "pickup_count": 4,
-      "drop_count": 2,
-      "clue_count": 2,
       "won": False,
       "current_room": 1,
       "Event_Logs": [
@@ -233,10 +225,6 @@ User's information.
       "profile_pic": "profile_pic.url",
       "secret_code": "pancakes1",
       "viz": 1,
-      "str": 1,
-      "pickup_count": 0,
-      "drop_count": 0,
-      "clue_count": 0,
       "won": False,
       "current_room": 1,
       "created_at": "2022-10-23 17:11:07",
@@ -300,10 +288,6 @@ Updates and returns an existing User.
     ```json
     {
       "viz": 2,
-      "str": 2,
-      "pickup_count": 2,
-      "drop_count": 2,
-      "clue_count": 7,
       "won": True,
       "current_room": 6
     }
@@ -323,10 +307,6 @@ Updates and returns an existing User.
       "profile_pic": "profile_pic.url",
       "secret_code": "pancakes1",
       "viz": 2,
-      "str": 2,
-      "pickup_count": 2,
-      "drop_count": 2,
-      "clue_count": 7,
       "won": True,
       "current_room": 7,
       "created_at": "2022-10-23 17:11:07"
@@ -344,10 +324,6 @@ Updates and returns an existing User.
       "status_code": 400,
       "errors": {
         "viz": "Viz must be an integer between 1-3",
-        "str": "Str must be an integer between 1-20",
-        "pickup_count": "Pickup count must be a positive integer",
-        "drop_count": "Drop count must be a positive integer",
-        "clue_count": "Clue count must be a positive integer",
         "won": "Won must be a boolean",
         "current_room": "Current room must be an integer between 1-8",
       }
