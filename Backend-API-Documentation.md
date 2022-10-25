@@ -403,13 +403,13 @@ Returns all of the current user's Rooms.
     ```
 
 
-### Get Details of a user's Room by progress_id
-Returns the details of a Room specified by its "progress id".
+### Get Details of a user's Room by id
+Returns the details of a Room specified by its id.
 
 - Require Authentication: True
 - Request
   - Method: GET
-  - URL: /api/user/<int:user_id>/rooms/<int:progress_id>
+  - URL: /api/rooms/<int:id>
   - Body: None
 -Successful Response
   - Status Code: 200
