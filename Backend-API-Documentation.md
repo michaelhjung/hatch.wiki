@@ -738,11 +738,11 @@ Updates and returns an existing Item.
     - Content-Type: application/json
   - Body:
     ```json
-  {
-    "name": "water",
-    "serial_id": "W4T3R",
-    "img": "water_img.url"
-  }
+    {
+      "name": "water",
+      "serial_id": "W4T3R",
+      "img": "water_img.url"
+    }
     ```
 - Successful Response
   - Status Code: 201
@@ -750,16 +750,16 @@ Updates and returns an existing Item.
     - Content-Type: application/json
   - Body:
     ```json
-  {
-    "id": 2,
-    "room_id": 1,
-    "user_id": 1,
-    "name": "water",
-    "serial_id": "W4T3R",
-    "img": "water_img.url",
-    "created_at": "2022-10-25 20:01:49",
-    "updated_at": "2022-10-26 21:05:30"
-  }
+    {
+      "id": 2,
+      "room_id": 1,
+      "user_id": 1,
+      "name": "water",
+      "serial_id": "W4T3R",
+      "img": "water_img.url",
+      "created_at": "2022-10-25 20:01:49",
+      "updated_at": "2022-10-26 21:05:30"
+    }
     ```
 - Error Response: Body Validation Error
   - Status Code: 400
