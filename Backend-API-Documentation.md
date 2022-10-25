@@ -507,7 +507,7 @@ Creates and returns a new Room.
     ```
 
 
-### Edit a Room
+### Update a Room
 Updates and returns an existing Room.
 
 - Require Authentication: True
@@ -887,7 +887,7 @@ Creates and returns a new Item.
     ```
 
 
-### Edit an Item
+### Update an Item
 Updates and returns an existing Item.
 
 - Require Authentication: True
@@ -1137,7 +1137,7 @@ Creates and returns a new Event Log.
     ```
 
 
-### Edit an Event Log
+### Update an Event Log
 Updates and returns an existing Event Log.
 
 - Require Authentication: True
@@ -1348,7 +1348,7 @@ Creates and returns a new Note.
     ```
 
 
-### Edit a Note
+### Update a Note
 Updates and returns an existing Note.
 
 - Require Authentication: True
