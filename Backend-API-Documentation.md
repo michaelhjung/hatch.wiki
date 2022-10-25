@@ -630,7 +630,7 @@ Deletes an existing Room.
 
 
 ## RoomImage
-### Get all room images by room id
+### Get all Room Images by room id
 Returns all of a room's images
 
 - Require Authentication: True
@@ -669,8 +669,8 @@ Returns all of a room's images
     ```
 
 
-### Get Details of a Room Image by room id
-Returns the details of a Room Image specified by a room id.
+### Get Details of a Room Image by Room id
+Returns the details of a Room Image specified by a Room id.
 
 - Require Authentication: True
 - Request
@@ -703,7 +703,7 @@ Returns the details of a Room Image specified by a room id.
     ```
 
 
-### Create a RoomImage
+### Create a Room Image
 Creates and returns a new Room Image.
 
 - Require Authentication: True
