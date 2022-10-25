@@ -860,7 +860,7 @@ Returns all of a Room's Event Logs.
 - Require Authentication: True
 - Request
   - Method: GET
-  - URL: /api/logs/room
+  - URL: /api/logs/room/<int:room_id>
   - Body: None
 - Successful Response
   - Status Code: 200
