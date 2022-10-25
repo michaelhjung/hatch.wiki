@@ -1273,7 +1273,7 @@ Updates and returns an existing Note.
     ```
 
 
-### Delete an Note
+### Delete a Note
 Deletes an existing Note.
 
 - Require Authentication: True
