@@ -470,7 +470,6 @@ Creates and returns a new Room.
   - Body:
     ```json
     {
-      "user_id": 1,
       "progress_id": 1,
       "name": "Start",
     }
@@ -486,6 +485,7 @@ Creates and returns a new Room.
       "user_id": 1,
       "progress_id": 1,
       "name": "Start",
+      "entered": false,
       "created_at": "2022-10-23 17:11:07",
       "updated_at": "2022-10-23 17:11:07"
     }
@@ -520,9 +520,9 @@ Updates and returns an existing Room.
   - Body:
     ```json
     {
-      "user_id": 1,
       "progress_id": 1,
-      "name": "Start (edited)"
+      "name": "Start (edited)",
+      "entered": true
     }
     ```
 - Successful Response
@@ -536,6 +536,7 @@ Updates and returns an existing Room.
       "user_id": 1,
       "progress_id": 1,
       "name": "Start (edited)",
+      "entered": true,
       "created_at": "2022-10-23 17:11:07",
       "updated_at": "2022-10-24 12:02:57"
     }
