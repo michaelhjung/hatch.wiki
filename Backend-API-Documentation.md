@@ -557,7 +557,7 @@ Updates and returns an existing Room.
          "progress_id": "Progress ID is required.",
          "name": "Name of room is required.",
          "img": "Image is required.",
-         "entered": "Entered is required."
+         "entered": "Entered boolean is required."
        }
     }
     ```
