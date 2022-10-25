@@ -37,7 +37,7 @@ Returns the information about the current user that is logged in.
 - Require Authentication: True
 - Request
   - Method: GET
-  - URL: /api/session
+  - URL: /api/auth/
   - Body: none
 
 - Successful Response
@@ -103,7 +103,7 @@ Logs in a current User with valid credentials and returns the current User's inf
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: /api/session
+  * URL: /api/auth/
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -204,7 +204,7 @@ User's information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: /api/users
+  * URL: /api/users/
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -365,7 +365,7 @@ Returns all of the current user's Rooms.
 - Require Authentication: True
 - Request
   - Method: GET
-  - URL: /api/user/<int:user_id>/rooms
+  - URL: /api/rooms/
   - Body: None
 - Successful Response
   - Status Code: 200
@@ -423,7 +423,7 @@ Returns the details of a Room specified by its id.
 - Require Authentication: True
 - Request
   - Method: GET
-  - URL: /api/rooms/<int:id>
+  - URL: /api/rooms/<int:room_id>
   - Body: None
 -Successful Response
   - Status Code: 200
@@ -488,7 +488,7 @@ Creates and returns a new Room.
 - Require Authentication: True
 - Request:
   - Method: POST
-  - URL: /api/user/<int:user_id>/rooms/new
+  - URL: /api/rooms/
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -538,7 +538,7 @@ Updates and returns an existing Room.
 - Require Proper Authorization: Room must belong to the current logged in user.
 - Request
   - Method: PUT
-  - URL: /api/user/<int:user_id>/rooms/<int:progress_id>
+  - URL: /api/rooms/<int:room_id>
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -600,7 +600,7 @@ Deletes an existing Room.
 - Require Proper Authorization: Room must belong to the current logged in user.
 - Request
   - Method: DELETE
-  - URL: /api/user/<int:user_id>/rooms/<int:progress_id>
+  - URL: /api/rooms/<int:room_id>
   - Body: None
 - Successful Response
   - Status Code: 200
@@ -629,6 +629,168 @@ Deletes an existing Room.
 #
 
 
+## RoomImage
+### Get all room images by room id
+Returns all of a room's images
+
+- Require Authentication: True
+- Request
+  - Method: GET
+  - URL: /api/rooms/images/<int:room_id>
+  - Body: None
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "Images": [
+        {
+          "id": 1,
+          "room_id": 1,
+          "name": "The Cave",
+          "img": "cave-img.url",
+          "order": 1
+        }
+      ]
+    }
+    ```
+- Error Response: Couldn't find Room Images with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Room couldn't be found.",
+      "status_code": 404
+    }
+    ```
+
+
+### Get Details of a user's Room by id
+Returns the details of a Room specified by its id.
+
+- Require Authentication: True
+- Request
+  - Method: GET
+  - URL: /api/images/<int:room_img_id>
+  - Body: None
+-Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+  ```json
+  {
+    "id": 1,
+    "room_id": 1,
+    "name": "The Cave",
+    "image": "cave-img.url",
+    "order": 1
+  }
+- Error Response: Couldn't find Room Image with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Room Image couldn't be found.",
+      "status_code": 404
+    }
+    ```
+
+
+### Create a RoomImage
+Creates and returns a new Room Image.
+
+- Require Authentication: True
+- Request:
+  - Method: POST
+  - URL: /api/images/
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "room_id": 1,
+      "name": "The Cave",
+      "img": "cave-img.url",
+      "order": 1
+    }
+- Successful Response
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "id": 1,
+      "room_id": 1,
+      "name": "The Cave",
+      "img": "cave-img.url",
+      "order": 1
+      "created_at": "2022-10-23 17:11:07",
+      "updated_at": "2022-10-23 17:11:07"
+    }
+    ```
+- Error Response: Body Validation Error
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Validation Error",
+      "staus_code": 400,
+      "errors": {
+         "room_id": "Room ID is required.",
+         "name": "Name of room is required.",
+         "img": "Room image url is required.",
+         "order": "Order of room image is required."
+       }
+    }
+    ```
+
+
+### Delete a Room Image
+Deletes an existing Room Image.
+
+- Require Authentication: True
+- Require Proper Authorization: Room of room image must belong to the current logged in user.
+- Request
+  - Method: DELETE
+  - URL: /api/images/<int:room_id>
+  - Body: None
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+- Error Response: Couldn't find a Room Image with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Room Image couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+
+#
+
+
 ## Item
 ### Get all items owned by the current User
 Returns all of the current user's Items.
@@ -636,7 +798,7 @@ Returns all of the current user's Items.
 - Require Authentication: True
 - Request
   - Method: GET
-  - URL: /api/user/<int:user_id>/items
+  - URL: /api/items/
   - Body: None
 - Successful Response
   - Status Code: 200
@@ -703,7 +865,7 @@ Creates and returns a new Item.
 - Require Authentication: True
 - Request:
   - Method: POST
-  - URL: /api/items
+  - URL: /api/items/
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -953,7 +1115,7 @@ Creates and returns a new Event Log.
 - Require Authentication: True
 - Request:
   - Method: POST
-  - URL: /api/logs
+  - URL: /api/logs/
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -1103,7 +1265,7 @@ Returns all of the current user's Notes.
 - Require Authentication: True
 - Request
   - Method: GET
-  - URL: /api/user/<int:user_id>/notes
+  - URL: /api/notes/
   - Body: None
 - Successful Response
   - Status Code: 200
@@ -1168,7 +1330,7 @@ Creates and returns a new Note.
 - Require Authentication: True
 - Request:
   - Method: POST
-  - URL: /api/notes
+  - URL: /api/notes/
   - Headers:
     - Content-Type: application/json
   - Body:
