@@ -3,20 +3,20 @@
 * Users progress data (i.e., event logs, items, notes) are saved in the account database.
 * Users can log out to end the session.
 
-## Rooms
+## 🚪Rooms
 * Rooms are created automatically upon account creation, and associated with the session user.
 * As the user advances in the game and interacts with the app, room data is created, read, and updated.
 
-## Items
+## 🗝️Items
 * As the user advances in the game and interacts with the app, item data is created, read, updated, and deleted.
 
-## Event Logs
+## 🪵Event Logs
 * As the user advances in the game and interacts with the app, event log data is created, read, updated, and deleted.
 
-## Notes
+## 📝Notes
 * Users can create, read, update, and delete notes.
 
-## Future Implementations
+## 🔮Future Implementations
 * Future updates will implement multi-player modes and other escape room "Games" (a collection of related rooms), that users can choose to play.
 
 <br/>
