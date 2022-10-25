@@ -639,35 +639,6 @@ Returns all of the current user's Items.
     ```
 
 
-### Get all items owned by a Room
-Returns all of a Room's items
-
-- Require Authentication: True
-- Request
-  - Method: GET
-  - URL: /api/room/<int:room_id>/items
-  - Body: None
-- Successful Response
-  - Status Code: 200
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-    ```json
-    {
-      "Items": [
-        {
-          "id": 1,
-          "room_id": 1,
-          "user_id": None,
-          "name": "key",
-          "serial_id": "K5723EFG",
-          "created_at": "2022-10-23 17:17:20"
-        }
-      ],
-    }
-    ```
-
-
 ### Get Details of an Item by ID
 Returns the details of an Item specified by its id.
 
