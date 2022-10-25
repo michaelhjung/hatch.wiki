@@ -38,7 +38,7 @@ Returns the information about the current user that is logged in.
 - Request
   - Method: GET
   - URL: /api/auth/
-  - Body: none
+  - Body: None
 
 - Successful Response
   - Status Code: 200
@@ -55,7 +55,7 @@ Returns the information about the current user that is logged in.
       "profile_pic": "profile_pic.url",
       "secret_code": "pancakes1",
       "viz": 3,
-      "won": False,
+      "won": false,
       "current_room": 1,
       "Event_Logs": [
         {
@@ -124,7 +124,7 @@ Logs in a current User with valid credentials and returns the current User's inf
       "profile_pic": "profile_pic.url",
       "secret_code": "pancakes1",
       "viz": 3,
-      "won": False,
+      "won": false,
       "current_room": 1,
       "Event_Logs": [
         {
@@ -225,7 +225,7 @@ User's information.
       "profile_pic": "profile_pic.url",
       "secret_code": "pancakes1",
       "viz": 1,
-      "won": False,
+      "won": false,
       "current_room": 1,
       "created_at": "2022-10-23 17:11:07",
       "updated_at": "2022-10-23 17:15:07"
@@ -288,7 +288,7 @@ Updates and returns an existing User.
     ```json
     {
       "viz": 2,
-      "won": True,
+      "won": true,
       "current_room": 6
     }
     ```
@@ -307,7 +307,7 @@ Updates and returns an existing User.
       "profile_pic": "profile_pic.url",
       "secret_code": "pancakes1",
       "viz": 2,
-      "won": True,
+      "won": true,
       "current_room": 7,
       "created_at": "2022-10-23 17:11:07"
       "updated_at": "2022-10-31 13:57:01"
@@ -815,7 +815,7 @@ Returns the details of an Item specified by its id.
   {
     "id": 1,
     "room_id": 1,
-    "user_id": None,
+    "user_id": null,
     "name": "key",
     "serial_id": "K5723EFG",
     "created_at": "2022-10-23 17:17:20",
@@ -1098,7 +1098,7 @@ Creates and returns a new Event Log.
     ```json
     {
       "room_id": 1,
-      "user_id": None,
+      "user_id": null,
       "title": "Waking Up",
       "body": "You wake up with a bad headache. Your vision is blurry.",
     }
