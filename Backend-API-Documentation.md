@@ -606,7 +606,7 @@ Deletes an existing Room.
 
 
 ## RoomImage
-### Get all Room Images by room id
+### Get all Room Images by Room id
 Returns all of a room's images
 
 - Require Authentication: True
