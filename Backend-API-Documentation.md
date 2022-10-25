@@ -831,7 +831,7 @@ Returns all of the current user's Event Logs.
 - Require Authentication: True
 - Request
   - Method: GET
-  - URL: /api/user/<int:user_id>/logs
+  - URL: /api/logs/user
   - Body: None
 - Successful Response
   - Status Code: 200
@@ -860,7 +860,7 @@ Returns all of a Room's Event Logs.
 - Require Authentication: True
 - Request
   - Method: GET
-  - URL: /api/room/<int:room_id>/logs
+  - URL: /api/logs/room
   - Body: None
 - Successful Response
   - Status Code: 200
