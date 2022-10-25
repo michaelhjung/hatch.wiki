@@ -669,8 +669,8 @@ Returns all of a room's images
     ```
 
 
-### Get Details of a user's Room by id
-Returns the details of a Room specified by its id.
+### Get Details of a user's Room Image by room id
+Returns the details of a Room Image specified by a room id.
 
 - Require Authentication: True
 - Request
