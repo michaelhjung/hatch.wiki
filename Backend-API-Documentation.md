@@ -1238,7 +1238,7 @@ Deletes an existing Event Log.
 
 
 ## Note
-### Get all Note owned by the current User
+### Get all Notes owned by the current User
 Returns all of the current user's Notes.
 
 - Require Authentication: True
