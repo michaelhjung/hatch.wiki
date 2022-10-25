@@ -356,6 +356,7 @@ Returns all of the current user's Rooms.
           "user_id": 1,
           "progress_id": 1,
           "name": "Start",
+          "entered": false,
           "Images": [
             {
               "id": 1,
@@ -412,6 +413,7 @@ Returns the details of a Room specified by its id.
     "user_id": 1,
     "progress_id": 1,
     "name": "Start",
+    "entered": false,
     "Images": [
       {
         "id": 1,
