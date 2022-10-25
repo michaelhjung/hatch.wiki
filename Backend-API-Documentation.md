@@ -717,11 +717,11 @@ Creates and returns a new Item.
     - Content-Type: application/json
   - Body:
     ```json
-  {
-    "name": "bat",
-    "serial_id": "Q4302G",
-    "img": "bat_img.url"
-  }
+    {
+      "name": "bat",
+      "serial_id": "Q4302G",
+      "img": "bat_img.url"
+    }
     ```
 - Successful Response
   - Status Code: 201
@@ -729,15 +729,15 @@ Creates and returns a new Item.
     - Content-Type: application/json
   - Body:
     ```json
-  {
-    "id": 2,
-    "room_id": 1,
-    "user_id": 1,
-    "name": "bat",
-    "serial_id": "Q4302G",
-    "img": "bat_img.url",
-    "created_at": "2022-10-25 20:01:49"
-  }
+    {
+      "id": 2,
+      "room_id": 1,
+      "user_id": 1,
+      "name": "bat",
+      "serial_id": "Q4302G",
+      "img": "bat_img.url",
+      "created_at": "2022-10-25 20:01:49"
+    }
     ```
 - Error Response: Body Validation Error
   - Status Code: 400
