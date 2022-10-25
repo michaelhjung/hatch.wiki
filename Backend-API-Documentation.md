@@ -982,10 +982,10 @@ Updates and returns an existing Event Log.
     - Content-Type: application/json
   - Body:
     ```json
-  {
-    "title": "Going to Sleep",
-    "body": "You are tired. So you go to sleep",
-  }
+    {
+      "title": "Going to Sleep",
+      "body": "You are tired. So you go to sleep",
+    }
     ```
 - Successful Response
   - Status Code: 201
@@ -993,15 +993,15 @@ Updates and returns an existing Event Log.
     - Content-Type: application/json
   - Body:
     ```json
-  {
-    "id": 1,
-    "room_id": 1,
-    "user_id": 1,
-    "title": "Going to Sleep",
-    "body": "You are tired. So you go to sleep",
-    "created_at": "2022-10-23 17:13:34",
-    "updated_at": "2022-10-29 08:00:02"
-  }
+    {
+      "id": 1,
+      "room_id": 1,
+      "user_id": 1,
+      "title": "Going to Sleep",
+      "body": "You are tired. So you go to sleep",
+      "created_at": "2022-10-23 17:13:34",
+      "updated_at": "2022-10-29 08:00:02"
+    }
     ```
 - Error Response: Body Validation Error
   - Status Code: 400
