@@ -68,7 +68,8 @@ Returns the information about the current user that is logged in.
             "user_id": 1,
             "title": "Waking Up",
             "body": "You wake up with a bad headache. Your vision is blurry.",
-            "created_at": "2022-10-23 17:13:34"
+            "created_at": "2022-10-23 17:13:34",
+            "updated_at": "2022-10-23 17:13:34"
         }
       ],
       "Items": [
@@ -78,7 +79,8 @@ Returns the information about the current user that is logged in.
             "user_id": 1,
             "name": "key",
             "serial_id": "K5723EFG",
-            "created_at": "2022-10-23 17:17:20"
+            "created_at": "2022-10-23 17:17:20",
+            "updated_at": "2022-10-23 17:17:20"
         }
       ],
       "Notes": [
@@ -87,7 +89,8 @@ Returns the information about the current user that is logged in.
             "user_id": 1,
             "title": "Room 1",
             "body": "My secret code is: bananapancakes1",
-            "created_at": "2022-10-23 17:15:07"
+            "created_at": "2022-10-23 17:15:07",
+            "updated_at": "2022-10-23 17:15:07"
         }
       ]
     }
@@ -138,7 +141,8 @@ Logs in a current User with valid credentials and returns the current User's inf
             "user_id": 1,
             "title": "Waking Up",
             "body": "You wake up with a bad headache. Your vision is blurry.",
-            "created_at": "2022-10-23 17:13:34"
+            "created_at": "2022-10-23 17:13:34",
+            "updated_at": "2022-10-23 17:13:34"
         }
       ],
       "Items": [
@@ -148,7 +152,8 @@ Logs in a current User with valid credentials and returns the current User's inf
             "user_id": 1,
             "name": "key",
             "serial_id": "K5723EFG",
-            "created_at": "2022-10-23 17:17:20"
+            "created_at": "2022-10-23 17:17:20",
+            "updated_at": "2022-10-23 17:17:20",
         }
       ],
       "Notes": [
@@ -157,7 +162,8 @@ Logs in a current User with valid credentials and returns the current User's inf
             "user_id": 1,
             "title": "Room 1",
             "body": "My secret code is: bananapancakes1",
-            "created_at": "2022-10-23 17:15:07"
+            "created_at": "2022-10-23 17:15:07",
+            "updated_at": "2022-10-23 17:15:07"
         }
       ]
     }
@@ -233,7 +239,8 @@ User's information.
       "clue_count": 0,
       "won": False,
       "current_room": 1,
-      "created_at": "2022-10-23 17:11:07"
+      "created_at": "2022-10-23 17:11:07",
+      "updated_at": "2022-10-23 17:15:07"
     }
     ```
 * Error response: User already exists with the specified email
@@ -373,7 +380,15 @@ Returns all of the current user's Rooms.
           "user_id": 1,
           "progress_id": 1,
           "name": "Start",
-          "img": "start_room_img.url",
+          "Images": [
+            {
+              "id": 1,
+              "room_id": 1,
+              "name": "The Cave",
+              "image": "cave-img.url",
+              "order": 1
+            }
+          ],
           "Event_Logs": [
             {
                 "id": 1,
@@ -381,7 +396,8 @@ Returns all of the current user's Rooms.
                 "user_id": 1,
                 "title": "Waking Up",
                 "body": "You wake up with a bad headache. Your vision is blurry.",
-                "created_at": "2022-10-23 17:13:34"
+                "created_at": "2022-10-23 17:13:34",
+                "updated_at": "2022-10-23 17:13:34"
             }
           ],
           "Items": [
@@ -391,7 +407,8 @@ Returns all of the current user's Rooms.
                 "user_id": 1,
                 "name": "key",
                 "serial_id": "K5723EFG",
-                "created_at": "2022-10-23 17:17:20"
+                "created_at": "2022-10-23 17:17:20",
+                "updated_at": "2022-10-23 17:17:20"
             }
           ],
         }
@@ -419,7 +436,15 @@ Returns the details of a Room specified by its id.
     "user_id": 1,
     "progress_id": 1,
     "name": "Start",
-    "img": "start_room_img.url",
+    "Images": [
+      {
+        "id": 1,
+        "room_id": 1,
+        "name": "The Cave",
+        "image": "cave-img.url",
+        "order": 1
+      }
+    ],
     "Event_Logs": [
       {
         "id": 1,
@@ -427,7 +452,8 @@ Returns the details of a Room specified by its id.
         "user_id": 1,
         "title": "Waking Up",
         "body": "You wake up with a bad headache. Your vision is blurry.",
-        "created_at": "2022-10-23 17:13:34"
+        "created_at": "2022-10-23 17:13:34",
+        "updated_at": "2022-10-23 17:13:34"
       }
     ],
     "Items": [
@@ -437,7 +463,8 @@ Returns the details of a Room specified by its id.
         "user_id": 1,
         "name": "key",
         "serial_id": "K5723EFG",
-        "created_at": "2022-10-23 17:17:20"
+        "created_at": "2022-10-23 17:17:20",
+        "updated_at": "2022-10-23 17:17:20"
       }
     ],
   }
@@ -470,7 +497,6 @@ Creates and returns a new Room.
       "user_id": 1,
       "progress_id": 1,
       "name": "Start",
-      "img": "start_room_img.url"
     }
     ```
 - Successful Response
@@ -484,8 +510,8 @@ Creates and returns a new Room.
       "user_id": 1,
       "progress_id": 1,
       "name": "Start",
-      "img": "start_room_img.url",
-      "created_at": "2022-10-23 17:11:07"
+      "created_at": "2022-10-23 17:11:07",
+      "updated_at": "2022-10-23 17:11:07"
     }
     ```
 - Error Response: Body Validation Error
@@ -499,8 +525,7 @@ Creates and returns a new Room.
       "staus_code": 400,
       "errors": {
          "progress_id": "Progress ID is required.",
-         "name": "Name of room is required.",
-         "img": "Image is required.",
+         "name": "Name of room is required."
        }
     }
     ```
@@ -521,8 +546,7 @@ Updates and returns an existing Room.
     {
       "user_id": 1,
       "progress_id": 1,
-      "name": "Start (edited)",
-      "img": "start_room_edited_img.url"
+      "name": "Start (edited)"
     }
     ```
 - Successful Response
@@ -536,7 +560,6 @@ Updates and returns an existing Room.
       "user_id": 1,
       "progress_id": 1,
       "name": "Start (edited)",
-      "img": "start_room_edited_img.url",
       "created_at": "2022-10-23 17:11:07",
       "updated_at": "2022-10-24 12:02:57"
     }
@@ -553,7 +576,6 @@ Updates and returns an existing Room.
       "errors": {
          "progress_id": "Progress ID is required.",
          "name": "Name of room is required.",
-         "img": "Image is required.",
          "entered": "Entered boolean is required."
        }
     }
@@ -630,7 +652,8 @@ Returns all of the current user's Items.
           "user_id": 1,
           "name": "key",
           "serial_id": "K5723EFG",
-          "created_at": "2022-10-23 17:17:20"
+          "created_at": "2022-10-23 17:17:20",
+          "updated_at": "2022-10-23 17:17:20"
         }
       ],
     }
@@ -657,7 +680,8 @@ Returns the details of an Item specified by its id.
     "user_id": None,
     "name": "key",
     "serial_id": "K5723EFG",
-    "created_at": "2022-10-23 17:17:20"
+    "created_at": "2022-10-23 17:17:20",
+    "updated_at": "2022-10-23 17:17:20"
   }
   ```
 - Error Response: Couldn't find the Item with the specified id
@@ -703,7 +727,8 @@ Creates and returns a new Item.
       "name": "bat",
       "serial_id": "Q4302G",
       "img": "bat_img.url",
-      "created_at": "2022-10-25 20:01:49"
+      "created_at": "2022-10-25 20:01:49",
+      "updated_at": "2022-10-25 20:01:49"
     }
     ```
 - Error Response: Body Validation Error
@@ -847,7 +872,8 @@ Returns all of the current user's Event Logs.
           "user_id": 1,
           "title": "Waking Up",
           "body": "You wake up with a bad headache. Your vision is blurry.",
-          "created_at": "2022-10-23 17:13:34"
+          "created_at": "2022-10-23 17:13:34",
+          "updated_at": "2022-10-23 17:13:34"
         }
       ],
     }
@@ -876,7 +902,8 @@ Returns all of a Room's Event Logs.
           "user_id": 1,
           "title": "Waking Up",
           "body": "You wake up with a bad headache. Your vision is blurry.",
-          "created_at": "2022-10-23 17:13:34"
+          "created_at": "2022-10-23 17:13:34",
+          "updated_at": "2022-10-23 17:13:34"
         }
       ],
     }
@@ -903,7 +930,8 @@ Returns the details of an Event Log specified by its id.
       "user_id": 1,
       "title": "Waking Up",
       "body": "You wake up with a bad headache. Your vision is blurry.",
-      "created_at": "2022-10-23 17:13:34"
+      "created_at": "2022-10-23 17:13:34",
+      "updated_at": "2022-10-23 17:13:34"
     }
   ```
 - Error Response: Couldn't find the Event Log with the specified id
@@ -949,7 +977,8 @@ Creates and returns a new Event Log.
       "user_id": 1, 
       "title": "Waking Up",
       "body": "You wake up with a bad headache. Your vision is blurry.",
-      "created_at": "2022-10-23 17:13:34"
+      "created_at": "2022-10-23 17:13:34",
+      "updated_at": "2022-10-23 17:13:34"
     }
     ```
 - Error Response: Body Validation Error
@@ -1089,7 +1118,8 @@ Returns all of the current user's Notes.
           "user_id": 1,
           "title": "My Note",
           "body": "Note to self: my secret_code is bananapancakes1.",
-          "created_at": "2022-10-23 17:15:07"
+          "created_at": "2022-10-23 17:15:07",
+          "updated_at": "2022-10-23 17:15:07"
         }
       ],
     }
@@ -1115,7 +1145,8 @@ Returns the details of a note specified by its id.
       "user_id": 1,
       "title": "My Note",
       "body": "Note to self: my secret_code is bananapancakes1.",
-      "created_at": "2022-10-23 17:15:07"
+      "created_at": "2022-10-23 17:15:07",
+      "updated_at": "2022-10-23 17:15:07"
     }
   ```
 - Error Response: Couldn't find the Note with the specified id
@@ -1158,7 +1189,8 @@ Creates and returns a new Note.
         "user_id": 1,
         "title": "My Note",
         "body": "Note to self: my secret_code is bananapancakes1.",
-        "created_at": "2022-10-23 17:15:07"
+        "created_at": "2022-10-23 17:15:07",
+        "updated_at": "2022-10-23 17:15:07"
       }
     ```
 - Error Response: Body Validation Error
