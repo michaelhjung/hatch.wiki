@@ -930,12 +930,12 @@ Creates and returns a new Event Log.
     - Content-Type: application/json
   - Body:
     ```json
-  {
-    "room_id": 1,
-    "user_id": None,
-    "title": "Waking Up",
-    "body": "You wake up with a bad headache. Your vision is blurry.",
-  }
+    {
+      "room_id": 1,
+      "user_id": None,
+      "title": "Waking Up",
+      "body": "You wake up with a bad headache. Your vision is blurry.",
+    }
     ```
 - Successful Response
   - Status Code: 201
@@ -943,14 +943,14 @@ Creates and returns a new Event Log.
     - Content-Type: application/json
   - Body:
     ```json
-  {
-    "id": 1,
-    "room_id": 1,
-    "user_id": 1,
-    "title": "Waking Up",
-    "body": "You wake up with a bad headache. Your vision is blurry.",
-    "created_at": "2022-10-23 17:13:34"
-  }
+    {
+      "id": 1,
+      "room_id": 1,
+      "user_id": 1, 
+      "title": "Waking Up",
+      "body": "You wake up with a bad headache. Your vision is blurry.",
+      "created_at": "2022-10-23 17:13:34"
+    }
     ```
 - Error Response: Body Validation Error
   - Status Code: 400
