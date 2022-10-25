@@ -401,7 +401,7 @@ Returns the details of a Room specified by its id.
   - Method: GET
   - URL: /api/rooms/<int:room_id>
   - Body: None
--Successful Response
+- Successful Response
   - Status Code: 200
   - Headers:
     - Content-Type: application/json
