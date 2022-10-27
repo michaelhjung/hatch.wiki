@@ -1,16 +1,17 @@
 ```js
 store = {
   session: {
-    userData,
-    EventLogs: [
-      {eventLogData},
-    ],
-    Items: [
-      {itemsData},
-    ],
-    Notes: [
-      {notesData},
-    ]
+    userData
+  },
+  items: {
+    [itemId]: {
+      itemData
+    },
+  },
+  notes: {
+    [noteId]: {
+      noteData
+    },
   },
   rooms: {
     [roomId]: {
@@ -19,7 +20,7 @@ store = {
         {logsData},
       ],
       Items: [
-        {itemsData},
+        {itemData},
       ],
     }
   },
