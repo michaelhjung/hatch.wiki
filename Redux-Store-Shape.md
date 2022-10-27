@@ -13,6 +13,11 @@ store = {
       noteData
     },
   },
+  logs: {
+    [logId]: {
+      logData
+    },
+  },
   rooms: {
     [roomId]: {
       roomData,
