@@ -3,14 +3,14 @@ store = {
   session: {
     userData
   },
-  items: {
-    [itemId]: {
-      itemData
-    },
-  },
   notes: {
     [noteId]: {
       noteData
+    },
+  },
+  items: {
+    [itemId]: {
+      itemData
     },
   },
   logs: {
