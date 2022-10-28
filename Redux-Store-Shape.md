@@ -27,6 +27,9 @@ store = {
       Items: [
         {itemData},
       ],
+      Images: [
+        {roomImagesData},
+      ],
     }
   },
 };
