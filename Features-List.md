@@ -12,13 +12,17 @@
 * Users can create, read, update, and delete items.
 
 ## 🪵Event Logs
-* As the user advances in the game and interacts with the app, event log data is created and read.
+* As the user advances in the game and interacts with the app, event log data is created, updated, and read.
 
 ## 📝Notes
 * Users can create, read, update, and delete notes.
 
 ## 🔮Future Implementations / Bonus Features:
-* Future updates will implement multi-player modes and other escape room "Games" (a collection of related rooms), that users can choose to play as well as the ability to choose color themes (e.g. light/dark mode).
+* The following are a list of potential future updates:
+  * Timer
+  * Other "Games" (a collection of related rooms) that users can choose to play
+  * Color themes (light/dark mode)
+  * Multi-player mode
 
 <br/>
 <br/>
