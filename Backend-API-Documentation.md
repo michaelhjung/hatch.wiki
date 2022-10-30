@@ -88,6 +88,17 @@ Returns the information about the current user that is logged in.
             "created_at": "2022-10-23 17:15:07",
             "updated_at": "2022-10-23 17:15:07"
         }
+      ],
+      "Rooms": [
+        {
+          "id": 1,
+          "user_id": 1,
+          "progress_id": 1,
+          "name": "Start",
+          "entered": false,
+          "created_at": "2022-10-23 17:11:07",
+          "updated_at": "2022-10-23 17:11:07"
+        }
       ]
     }
     ```
@@ -156,6 +167,17 @@ Logs in a current User with valid credentials and returns the current User's inf
             "body": "My secret code is: bananapancakes1",
             "created_at": "2022-10-23 17:15:07",
             "updated_at": "2022-10-23 17:15:07"
+        }
+      ],
+      "Rooms": [
+        {
+          "id": 1,
+          "user_id": 1,
+          "progress_id": 1,
+          "name": "Start",
+          "entered": false,
+          "created_at": "2022-10-23 17:11:07",
+          "updated_at": "2022-10-23 17:11:07"
         }
       ]
     }
@@ -228,7 +250,11 @@ User's information.
       "won": false,
       "current_room": 1,
       "created_at": "2022-10-23 17:11:07",
-      "updated_at": "2022-10-23 17:15:07"
+      "updated_at": "2022-10-23 17:15:07",
+      "Event_Logs": [],
+      "Items": [],
+      "Notes": [],
+      "Rooms": []
     }
     ```
 * Error response: User already exists with the specified email
