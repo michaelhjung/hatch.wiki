@@ -6,16 +6,20 @@
 ## 🚪Rooms
 * Rooms are created automatically upon account creation, and associated with the session user.
 * As the user advances in the game and interacts with the app, room data is created, read.
+* Room data is deleted and re-created upon clicking the "Reset Game Data" button.
 
 ## 🗝️Items
 * As the user advances in the game and interacts with the app, item data is created, read, updated, and deleted.
 * Users can create, read, update, and delete items.
+* User items are deleted upon clicking the "Reset Game Data" button.
 
 ## 🪵Event Logs
 * As the user advances in the game and interacts with the app, event log data is created, updated, and read.
+* User event log history data is deleted upon clicking the "Reset Game Data" button.
 
 ## 📝Notes
 * Users can create, read, update, and delete notes.
+* User notes are deleted upon clicking the "Reset Game Data" button.
 
 ## 🔮Future Implementations / Bonus Features:
 * The following are a list of potential future updates:
