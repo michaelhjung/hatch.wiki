@@ -18,5 +18,8 @@
 ## 🖼️[Wireframes](https://github.com/michaelhjung/hatch/wiki/Wireframes)
   Rough lofi version wireframes.
 
+## 🎬[BTS/Game Walkthrough](https://github.com/michaelhjung/hatch/wiki/BTS---Game-Walkthrough-*SPOILER-WARNING*)
+  A walkthrough of each room, some behind the scenes info.
+
 ## 🙋[Why hatch?](https://github.com/michaelhjung/hatch/wiki/Why-hatch%3F)
   Decision-making process for choosing this project as my App Academy capstone project.
