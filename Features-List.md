@@ -1,4 +1,4 @@
-## User Accounts
+## 👤 User Accounts
 * Users can create an account, which will have some default attributes upon creation that may or may not be used in the game.
 * Users progress data (i.e., event logs, items, notes) are saved in the account database.
 * Users can log out to end the session.
