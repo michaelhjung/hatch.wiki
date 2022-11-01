@@ -24,6 +24,7 @@
 ## 🔮Future Implementations / Bonus Features:
 * The following are a list of potential future updates:
   * Timer
+  * Room "Scenes" (A carousel of room images per room)
   * Other "Games" (a collection of related rooms) that users can choose to play
   * Color themes (light/dark mode)
   * Multi-player mode
