@@ -21,6 +21,17 @@
 * As a logged in user, I want to log out via an intuitive way by clicking on the user profile button near the top of the page.
   * While on any page of the site:
     * I can log out of my account and be redirected to the home page.
+### Enter First Room
+* As a logged in user, I want to be able to enter the first room in the game by clicking on the `Enter Room 1` button.
+  * This button should be there even if there is a `Last Entered Room` button, in case I want to re-start from the 1st room.
+### Enter Last Entered Room
+* As a logged in user, I want to be able to enter the last room I left off in the game by clicking on the `Last Entered Room` button.
+  * This button also shows which room # I left off in.
+  * This button only appears if, as a user, my last room entered was not room 1.
+  * This button will disappear if I re-enter room 1, which will then become my new `Last Entered Room` and only the `Enter Room 1` button will be shown (so there is no redundant data).
+### Reset User Game Data
+* As a logged in user, I want to be able to reset my game data with a button.
+  * This button should confirm if I actually want to reset my game data, in case it was an accidental click.
 
 
 ## Notes
