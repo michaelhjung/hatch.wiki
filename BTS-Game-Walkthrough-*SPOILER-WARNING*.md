@@ -4,19 +4,10 @@
 
 <br>
 <br>
-<br>
-<br>
-<br>
 
-<div><i>--continue scrolling for the walkthrough--</i></div>
+<h2>Link to Video Walkthrough:</h2>
 
-<br>
-<br>
-<br>
-<br>
-<br>
-
-<div><i>--continue scrolling for the walkthrough--</i></div>
+[![Video Walkthrough](https://i.imgur.com/nrwZwQP.jpg)](https://youtu.be/y7O0kmVCACU)
 
 <br>
 <br>
@@ -24,7 +15,7 @@
 <br>
 <br>
 
-<div><i>--continue scrolling for the walkthrough--</i></div>
+<div><i>--continue scrolling for the written walkthrough--</i></div>
 
 <br>
 <br>
@@ -32,7 +23,7 @@
 <br>
 <br>
 
-<div><i>--continue scrolling for the walkthrough--</i></div>
+<div><i>--continue scrolling for the written walkthrough--</i></div>
 
 <br>
 <br>
@@ -40,7 +31,23 @@
 <br>
 <br>
 
-<div><i>--continue scrolling for the walkthrough--</i></div>
+<div><i>--continue scrolling for the written walkthrough--</i></div>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<div><i>--continue scrolling for the written walkthrough--</i></div>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<div><i>--continue scrolling for the written walkthrough--</i></div>
 
 <br>
 <br>
